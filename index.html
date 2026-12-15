@@ -5,11 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Hello World</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="sk" class="active" aria-pressed="true">SK</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
     <main>
-      <h1>Hello World</h1>
-      <p>Vitajte na našej úvodnej stránke.</p>
+      <h1 data-i18n="title">Hello World</h1>
+      <p data-i18n="subtitle">Vitajte na našej úvodnej stránke.</p>
     </main>
   </body>
 </html>
